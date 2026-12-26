@@ -70,5 +70,13 @@
     "cost": 59,
     "cycle": "monthly",
     "renewalDate": "2026-09-25"
+  },
+  {
+    "id": "1798283663591",
+    "name": "HBO max",
+    "category": "תוכן ובידור",
+    "cost": 64,
+    "cycle": "monthly",
+    "renewalDate": "2027-01-25"
   }
 ]
